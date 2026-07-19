@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aibecoding",
+  "description": "Claude Code plugins for AIBE coding",
+  "owner": { "name": "Gene Kastyshyn" },
+  "plugins": [
+    {
+      "name": "aibecoding-story",
+      "description": "Define, refine, estimate, and implement a SCRUM story using the AIBE Coding workflow.",
+      "version": "1.0.0",
+      "category": "development",
+      "source": "./claude-plugins/aibecoding-story"
+    },
+    {
+      "name": "aibecoding-one-on-one",
+      "description": "Hold a one-on-one with Claude to review your collaboration, identify what worked, what didn't, and agree on practical ways to become a stronger human-AI team.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./claude-plugins/aibecoding-one-on-one"
+    }
+  ]
+}

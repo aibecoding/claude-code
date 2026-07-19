@@ -1,0 +1,7 @@
+{
+  "name": "aibecoding-story",
+  "description": "Define, refine, estimate, and implement a SCRUM story using the AIBE Coding workflow.",
+  "version": "1.0.0",
+  "author": { "name": "Gene Kastyshyn" },
+  "commands": "./commands/"
+}

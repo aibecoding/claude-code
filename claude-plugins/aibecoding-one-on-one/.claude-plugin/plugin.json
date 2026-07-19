@@ -1,0 +1,7 @@
+{
+  "name": "aibecoding-one-on-one",
+  "description": "Hold a one-on-one with Claude to review your collaboration, identify what worked, what didn't, and agree on practical ways to become a stronger human-AI team.",
+  "version": "1.0.0",
+  "author": { "name": "Gene Kastyshyn" },
+  "commands": "./commands/"
+}
