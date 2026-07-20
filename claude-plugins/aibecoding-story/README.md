@@ -2,32 +2,44 @@
 
 ## The Human Scenario of aibecoding-story plugin
 
-You are a business owner or engineering manager with a wish sketched in a few sentences. You know a skilled developer could turn that sketch into a story and then into working software — but only if you engage them the way you would any respected colleague: explain what you want, say plainly that you expect proactive judgment, and name the specific places where their professional opinion matters most.
+You are a product owner with a rough idea for a new agile story. The idea appears feasible and does not constitute a research task. The idea is formulated as one or two sentences—sufficient to understand what you want, but insufficient to start coding.
 
-A superficial exchange skips that step. The developer, unsure what's truly wanted, fills the gaps silently and ships something that "technically" matches the ask — assumptions buried in the diff, risks nobody flagged, corners cut where they wouldn't show. You find out weeks later, once more work has been built on top.
+A brilliant engineer — [described here](https://kastyshyn.com/posts/agents-from-anatomy-to-psychology/) —will work on the story.
 
-A strong collaborator works differently. Before writing the story, they tell you what they assumed and what worries them. Before writing code, they check their riskiest assumption with you. After the work is done, they tell you what they noticed along the way — not just what you asked about.
+You are interested in ensuring the solution is implemented properly for the long term, without causing future problems or side effects,and that no corners are cut.
 
-This plugin structures human-AI collaboration on that same model: engage Claude as the second kind of colleague, not the first.
+Based on the AI's psychological profile, the aibecoding-story plugin structures your interaction with the AI to achieve the best possible results in the most optimal way.
+
+In terms of steps, it’s standard: first you get the description of the story, and then you implement it. As for the details of the steps, the plugin’s functionality—which takes into account the performer's psychological profile and management best practices—helps achieve results.
 
 ---
 
 ## Benefits
 
-Use `aibecoding-story` whenever an idea needs to survive the trip from a one-line wish to working code — without assumptions hiding in the diff or risk surfacing only after the fact.
+Use `aibecoding-story` to turn a rough idea into a well-specified story, then into working code, without losing the reasoning in between.
 
-* **Catch risks before they're code:** Every story ends with a Notices section — assumptions, gaps, and risks named explicitly, while fixing them still costs a sentence, not a rewrite.
-* **Avoid unreviewable diffs:** Confirming the story before implementation starts means you're never handed a large, suspicious change you have to reverse-engineer to trust.
-* **Learn what the code doesn't say:** Post Implementation Notes report what surfaced during the work — shortcomings, risky calls, anything worth knowing — so you decide before committing, not weeks later.
-* **Get a partner, not a contractor:** Claude checks its riskiest assumption with you before proceeding, sharing responsibility for the result instead of just handing off code.
+* **Surfaces hidden assumptions early:** Every generated story states its most load-bearing assumption and biggest risk before you commit to it — not after implementation reveals it was wrong.
+* **Achieves high-quality results at every stage of design and implementation:** You won't have to deal with future problems and inconsistencies by examining the generated code. Everything will be explained to you clearly, in plain language, and on time.
 
 ---
 
 ## What's in this plugin?
-- `/a9_task_create_from_draft` command: Turns a draft feature description into a full story in `TASKS.md`.
+- `/a9_task_create_from_draft` command: Turns a draft feature description in the `TASKS_DRAFT.md` into a full story in `TASKS.md`.
 - `/a9_task_implement` command: Implements a story from `TASKS.md`.
 
 ## Usage of `/a9_task_create_from_draft` command
+create `TASKS_DRAFT.md` in the root folder of the project with content
+```
+## FEAT_DRAFT-01 <your feature name>
+### Description
+<your feature brief description>
+
+### acceptance criteria
+<your feature acceptance criteria>
+```
+
+Create empty `TASKS.md` in the root folder of the project.
+
 ```
 /a9_task_create_from_draft <feature name or draft excerpt>
 ```
