@@ -1,6 +1,6 @@
 # Claude Code plugins for `AIBE coding` framework 
 
-Two plugins that make AI-assisted development more intentional and more effective.
+Three plugins that make AI-assisted development more intentional and more effective.
 
 ---
 
@@ -15,6 +15,7 @@ Framing it this way means you always know when to reach for a given plugin, beca
 
 - **`aibecoding-story`** is how you'd work with a developer across the whole life of a story, from idea to shipped code — not letting them treat any step as a formality to rubber-stamp and hand back, but asking them to examine it from every angle and tell you what they noticed, at each stage.
 - **`aibecoding-one-on-one`** is the coffee-machine conversation you'd have with a talented developer after finishing a piece of work together — what went well, what should change next time.
+- **`aibecoding-whiteboard`** is the whiteboard session you'd have with a sharp colleague before committing to an approach — laying out context, taking explicit turns, and landing on a decision together instead of scrolling back through chat to reconstruct how you got there.
 
 Each plugin below is built the same way: find the human relationship, then structure the AI interaction around it.
 
@@ -27,6 +28,9 @@ Define, refine, estimate, and implement a SCRUM story using the AIBE Coding work
 
 ### [aibecoding-one-on-one](./claude-plugins/aibecoding-one-on-one)
 Hold a one-on-one with Claude to review your collaboration, identify what worked, what didn't, and agree on practical ways to become a stronger human-AI team.
+
+### [aibecoding-whiteboard](./claude-plugins/aibecoding-whiteboard)
+Think through a technical decision with Claude on a shared whiteboard — capture context, weigh options across alternating turns, and record the decision you reach.
 
 ---
 
@@ -41,6 +45,7 @@ Hold a one-on-one with Claude to review your collaboration, identify what worked
 ```
 /plugin install aibecoding-story@aibecoding
 /plugin install aibecoding-one-on-one@aibecoding
+/plugin install aibecoding-whiteboard@aibecoding
 ```
 
 **Scope options:**

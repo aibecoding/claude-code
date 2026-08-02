@@ -1,0 +1,7 @@
+{
+  "name": "aibecoding-whiteboard",
+  "description": "Think through a technical decision with Claude on a shared whiteboard — capture context, weigh options across alternating turns, and record the decision you reach.",
+  "version": "1.0.0",
+  "author": { "name": "Gene Kastyshyn" },
+  "commands": "./commands/"
+}
